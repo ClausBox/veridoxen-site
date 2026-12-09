@@ -6,6 +6,7 @@ VERIDOXEN is a service carried out by people who review project documentation fo
 
 ## The site
 
+- [Privacy notice](https://veridoxen.com/privacy/): who the controller is, what the contact form and the booking calendar collect, which providers handle it, and how long it is kept.
 - [VERIDOXEN home page](https://veridoxen.com/): the services, how an engagement runs, sample deliverables, sectors, indicative pricing in euro, common questions and the contact form with a booking calendar for a 30-minute scoping call.
 
 ## What VERIDOXEN does
@@ -25,4 +26,5 @@ VERIDOXEN is a service carried out by people who review project documentation fo
 ## Contact
 
 - Email: hello@veridoxen.com
+- [VERIDOXEN on LinkedIn](https://www.linkedin.com/company/veridoxen)
 - [Contact form and booking](https://veridoxen.com/#contact)
