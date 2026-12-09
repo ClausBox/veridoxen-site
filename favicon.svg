@@ -1,12 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffd07a" />
-      <stop offset="1" stop-color="#ffb43f" />
-    </linearGradient>
-  </defs>
-  <rect width="32" height="32" rx="9" fill="#101217" />
-  <rect x="0.5" y="0.5" width="31" height="31" rx="8.5" fill="none" stroke="#ffffff" stroke-opacity="0.12" />
-  <path d="M8 9.5 16 23 24 9.5" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M11 27h10" fill="none" stroke="#5fd3b4" stroke-width="2" stroke-linecap="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Veridoxen">
+  <rect width="32" height="32" rx="2" fill="#090B0E"/>
+  <g transform="translate(7.11 7.67) scale(0.556)">
+  <polygon fill="#F2F4F7" points="3,5 9.5,5 14.8,17.5 11.2,25"/>
+  <polygon fill="#EAA020" points="13.4,25 17.6,25 29.5,4 23.5,4"/>
+  </g>
 </svg>
