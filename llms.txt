@@ -1,0 +1,28 @@
+# VERIDOXEN
+
+> VERIDOXEN checks construction and commissioning documentation before it is handed over: test packs, QA/QC and ITP records, commissioning evidence and turnover dossiers. It works remotely, for projects in the United Kingdom, Ireland and the European Union.
+
+VERIDOXEN is a service carried out by people who review project documentation for completeness and return a register of what is missing. It works inside the document system a project already uses and under a confidentiality agreement signed before any file is shared. Technical approval stays with the project team. VERIDOXEN is operated by TechBay SRL, a company registered in Romania.
+
+## The site
+
+- [VERIDOXEN home page](https://veridoxen.com/): the services, how an engagement runs, sample deliverables, sectors, indicative pricing in euro, common questions and the contact form with a booking calendar for a 30-minute scoping call.
+
+## What VERIDOXEN does
+
+- Document control: one register for drawings, submittals, RFIs and transmittals, with every revision, approver and date traceable.
+- QA/QC and ITP management: inspection and test plans tracked to sign-off, with hold and witness points evidenced.
+- Commissioning and test packs: test sheets and results captured per system and per asset, signed and linked back to the register.
+- Turnover and handover dossiers: the closeout pack assembled to the client's index, with as-built drawings, O&M manuals, warranties, certificates and training records.
+- Compliance and traceability: every record tied to a requirement, a revision and a named approver.
+- Digital handover and asset data: structured asset registers delivered in the format the client's system expects.
+
+## Who it is for
+
+- Main contractors, MEP contractors, electrical subcontractors and commissioning specialists.
+- Sectors: data centre fit-out, pharmaceutical and cleanroom, industrial and process, energy and utilities.
+
+## Contact
+
+- Email: hello@veridoxen.com
+- [Contact form and booking](https://veridoxen.com/#contact)
